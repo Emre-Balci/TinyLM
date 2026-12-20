@@ -1,0 +1,6 @@
+build/
+out/
+.cache/
+# Datasets, token files and checkpoints: downloaded or made again, never committed (AGENTS.md, "Data").
+data/
+__pycache__/

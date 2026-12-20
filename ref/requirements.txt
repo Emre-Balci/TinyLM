@@ -1,0 +1,5 @@
+# The versions the reference files of testdata/ are made with (setup_venv.sh). PyTorch and numpy are the versions
+# of Trader's tools/transformer, already checked on this machine.
+torch==2.16.0+cpu
+numpy==2.5.5
+tiktoken==0.14.0
